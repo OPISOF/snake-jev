@@ -1,0 +1,30 @@
+[project]
+name = "snake-jev"
+version = "0.1.0"
+description = "Add your description here"
+authors = [{ name = "OPISOF", email = "vas6628346@icloud.com" }]
+requires-python = ">=3.11"
+readme = "README.md"
+dependencies = [
+    "pygame",
+    "matplotlib",
+    "typesafe-sdk",
+]
+
+[project.scripts]
+snake-jev = "snake_jev:main"
+
+[dependency-groups]
+dev = []
+
+[tool.uv]
+package = false
+default-groups = "all"
+
+[[tool.uv.index]]
+name = "pypi"
+url = "https://pypi.org/simple"
+
+[build-system]
+requires = ["uv_build>=0.13.17,<0.14.0"]
+build-backend = "uv_build"
